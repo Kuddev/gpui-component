@@ -34,11 +34,11 @@ gpui-component-macros = { path = "crates/macros", version = "0.5.1" }
 gpui-component-assets = { path = "crates/assets", version = "0.5.1" }
 story = { path = "crates/story" }
 
-gpui = { git = "https://github.com/Kuddev/zed", rev = "8088bac944afedf2fc3056bf968fbbcea3cdc87d" }
-gpui_platform = { git = "https://github.com/Kuddev/zed", rev = "8088bac944afedf2fc3056bf968fbbcea3cdc87d", features = ["font-kit", "x11", "wayland", "runtime_shaders"] }
-gpui_web = { git = "https://github.com/Kuddev/zed", rev = "8088bac944afedf2fc3056bf968fbbcea3cdc87d" }
-gpui_macros = { git = "https://github.com/Kuddev/zed", rev = "8088bac944afedf2fc3056bf968fbbcea3cdc87d" }
-reqwest_client = { git = "https://github.com/Kuddev/zed", rev = "8088bac944afedf2fc3056bf968fbbcea3cdc87d" }
+gpui = { git = "https://github.com/Kuddev/zed", rev = "59f72975a6f72f57caff72cf39f581afc50e80bf" }
+gpui_platform = { git = "https://github.com/Kuddev/zed", rev = "59f72975a6f72f57caff72cf39f581afc50e80bf", features = ["font-kit", "x11", "wayland", "runtime_shaders"] }
+gpui_web = { git = "https://github.com/Kuddev/zed", rev = "59f72975a6f72f57caff72cf39f581afc50e80bf" }
+gpui_macros = { git = "https://github.com/Kuddev/zed", rev = "59f72975a6f72f57caff72cf39f581afc50e80bf" }
+reqwest_client = { git = "https://github.com/Kuddev/zed", rev = "59f72975a6f72f57caff72cf39f581afc50e80bf" }
 sum-tree = { version = "0.2.0", package = "zed-sum-tree" }
 # reqwest = { version = "0.12.15-zed", package = "zed-reqwest" }
 reqwest = { git = "https://github.com/zed-industries/reqwest.git", rev = "c15662463bda39148ba154100dd44d3fba5873a4", default-features = false, features = [
